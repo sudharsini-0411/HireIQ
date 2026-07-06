@@ -297,21 +297,5 @@ docker run -p 3000:3000 hireiq
 - Framer Motion for animations
 - Responsive design principles
 
-## 📄 License
 
-This project is private and proprietary. All rights reserved.
 
-## 👨‍💻 Author
-
-**Ravi Mistry**
-
-- GitHub: [@Ravi0529](https://github.com/Ravi0529/)
-- Twitter: [@Ravidotexe](https://x.com/Ravidotexe/)
-- Email: mistryravi051005@gmail.com
-
----
-
-<div align="center">
-  <p>Built with ❤️ using Next.js, TypeScript, and AI</p>
-  <p>© 2025 HireIQ. All rights reserved.</p>
-</div>
